@@ -1,0 +1,58 @@
+[
+  {
+    "symptom": "fever",
+    "disease": "Common Cold",
+    "summary": "Mild viral infection, usually self-limiting",
+    "questions": "Do you have cough or sore throat?",
+    "first_aid": "Take rest, stay hydrated, and use paracetamol if needed"
+  },
+  {
+    "symptom": "chest pain",
+    "disease": "Heart Problem",
+    "summary": "Possible cardiac issue that may need urgent care",
+    "questions": "Do you feel pain in left arm or shortness of breath?",
+    "first_aid": "Take aspirin and rush to hospital immediately"
+  },
+  {
+    "symptom": "headache",
+    "disease": "Migraine",
+    "summary": "Neurological issue often triggered by stress, light, or dehydration",
+    "questions": "Do you feel sensitivity to light or nausea?",
+    "first_aid": "Rest in a dark room, avoid loud noise, and take prescribed medicine"
+  },
+  {
+    "symptom": "stomach pain",
+    "disease": "Food Poisoning",
+    "summary": "Caused by contaminated food leading to nausea, vomiting, and diarrhea",
+    "questions": "Did you eat outside food recently?",
+    "first_aid": "Drink ORS, stay hydrated, and avoid solid food until better"
+  },
+  {
+    "symptom": "shortness of breath",
+    "disease": "Asthma",
+    "summary": "Chronic respiratory condition causing airway narrowing",
+    "questions": "Do you feel tightness in chest or wheezing?",
+    "first_aid": "Use your inhaler if prescribed, sit upright, and avoid triggers"
+  },
+  {
+    "symptom": "rash",
+    "disease": "Allergy",
+    "summary": "Skin reaction due to allergens like dust, food, or medicine",
+    "questions": "Did you eat anything unusual or take new medicine?",
+    "first_aid": "Apply calamine lotion, avoid allergen, and take antihistamine if required"
+  },
+  {
+    "symptom": "joint pain",
+    "disease": "Arthritis",
+    "summary": "Inflammatory condition affecting joints",
+    "questions": "Do you feel stiffness in the morning or swelling in joints?",
+    "first_aid": "Do light exercise, apply warm compress, and take pain relief medicine if prescribed"
+  },
+  {
+    "symptom": "high sugar",
+    "disease": "Diabetes",
+    "summary": "Metabolic disorder causing high blood sugar",
+    "questions": "Do you feel excessive thirst or frequent urination?",
+    "first_aid": "Check blood sugar, avoid sweets, and consult your doctor for insulin/medication"
+  }
+]
